@@ -1,0 +1,11 @@
+<resources>
+    <style name="AureliaTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#35DDF4</item>
+        <item name="android:statusBarColor">#091329</item>
+        <item name="android:navigationBarColor">#091329</item>
+        <item name="android:windowSplashScreenBackground">#091329</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/aurelia_logo</item>
+        <item name="android:windowSplashScreenAnimationDuration">650</item>
+    </style>
+</resources>
